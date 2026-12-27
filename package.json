@@ -16,7 +16,7 @@
     "applesauce-loaders": "^3.1.0",
     "applesauce-relay": "^3.1.0",
     "applesauce-signers": "^3.1.0",
-    "fast-xml-parser": "^5.2.5",
+    "fast-xml-parser": "^5.12.2",
     "moq-and-other-stuff": "file:./libs/moq-and-other-stuff",
     "nostr-tools": "^2.17.0",
     "pixi.js": "^8.13.2",
